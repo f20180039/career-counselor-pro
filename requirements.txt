@@ -1,5 +1,4 @@
-google-cloud-aiplatform
-agent-development-kit
+google-cloud-aiplatform[reasoningengine,langchain]
 wikipedia-api
 flask
 gunicorn
