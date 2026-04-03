@@ -1,0 +1,5 @@
+google-cloud-aiplatform
+agent-development-kit
+wikipedia-api
+flask
+gunicorn
